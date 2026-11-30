@@ -2,5 +2,5 @@
 
 <h2> Skills </h2>
 <div style="display: flex">
-    <img src="https://skillicons.dev/icons?i=ts,js,python,cpp,php,react,nextjs,redux,nodejs,express,html,css,tailwindcss,mysql,postgres,docker,linux,figma,git"/>
+    <img src="https://skillicons.dev/icons?i=ts,js,python,cpp,php,react,nextjs,redux,nodejs,html,css,tailwindcss,mysql,postgres,docker,linux,figma,git"/>
 </div>
